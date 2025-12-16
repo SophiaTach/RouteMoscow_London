@@ -1,0 +1,617 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D11726F82EB168F00050D957 /* CityRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11726F72EB168EE0050D957 /* CityRowView.swift */; };
+		D13821C52EB126B90018F10E /* RouteMoscow_LondonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821C12EB126B90018F10E /* RouteMoscow_LondonApp.swift */; };
+		D13821CD2EB129570018F10E /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821CC2EB1294C0018F10E /* City.swift */; };
+		D13821CF2EB129730018F10E /* Weather.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821CE2EB129630018F10E /* Weather.swift */; };
+		D13821D12EB1298A0018F10E /* News.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821D02EB129870018F10E /* News.swift */; };
+		D13821D42EB129C30018F10E /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821D32EB129B70018F10E /* WeatherService.swift */; };
+		D13821D82EB12A0F0018F10E /* NewsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821D72EB12A0C0018F10E /* NewsService.swift */; };
+		D13821DB2EB12A400018F10E /* CityListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821DA2EB12A340018F10E /* CityListViewModel.swift */; };
+		D13821DD2EB12A5B0018F10E /* NewsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821DC2EB12A590018F10E /* NewsViewModel.swift */; };
+		D13821DF2EB12A770018F10E /* NewsDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821DE2EB12A750018F10E /* NewsDetailViewModel.swift */; };
+		D13821E22EB12AE70018F10E /* AnimatedCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821E12EB12ADE0018F10E /* AnimatedCell.swift */; };
+		D13821E42EB12AFF0018F10E /* CityListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821E32EB12AFD0018F10E /* CityListView.swift */; };
+		D13821E62EB12B190018F10E /* NewsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821E52EB12B140018F10E /* NewsListView.swift */; };
+		D13821E82EB12B2D0018F10E /* NewsDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821E72EB12B200018F10E /* NewsDetailView.swift */; };
+		D13821EA2EB12B680018F10E /* README.md.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13821E92EB12B660018F10E /* README.md.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D13821A32EB1269E0018F10E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D138218D2EB1269C0018F10E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D13821942EB1269C0018F10E;
+			remoteInfo = "Moscow - London";
+		};
+		D13821AD2EB1269E0018F10E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D138218D2EB1269C0018F10E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D13821942EB1269C0018F10E;
+			remoteInfo = "Moscow - London";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D11726F42EB165A80050D957 /* RouteMoscow_London.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = RouteMoscow_London.app; path = "/Users/sophi-toffee/Desktop/RouteMoscow_London/build/Debug-iphoneos/RouteMoscow_London.app"; sourceTree = "<absolute>"; };
+		D11726F52EB165A80050D957 /* RouteMoscow_LondonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = RouteMoscow_LondonTests.xctest; path = "/Users/sophi-toffee/Desktop/RouteMoscow_London/build/Debug-iphoneos/RouteMoscow_London.app/PlugIns/RouteMoscow_LondonTests.xctest"; sourceTree = "<absolute>"; };
+		D11726F62EB165A80050D957 /* RouteMoscow_LondonUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = RouteMoscow_LondonUITests.xctest; path = "/Users/sophi-toffee/Desktop/RouteMoscow_London/build/Debug-iphoneos/RouteMoscow_LondonUITests-Runner.app/PlugIns/RouteMoscow_LondonUITests.xctest"; sourceTree = "<absolute>"; };
+		D11726F72EB168EE0050D957 /* CityRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityRowView.swift; sourceTree = "<group>"; };
+		D13821C12EB126B90018F10E /* RouteMoscow_LondonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteMoscow_LondonApp.swift; sourceTree = "<group>"; };
+		D13821CC2EB1294C0018F10E /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		D13821CE2EB129630018F10E /* Weather.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weather.swift; sourceTree = "<group>"; };
+		D13821D02EB129870018F10E /* News.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = News.swift; sourceTree = "<group>"; };
+		D13821D32EB129B70018F10E /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		D13821D72EB12A0C0018F10E /* NewsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsService.swift; sourceTree = "<group>"; };
+		D13821DA2EB12A340018F10E /* CityListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityListViewModel.swift; sourceTree = "<group>"; };
+		D13821DC2EB12A590018F10E /* NewsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsViewModel.swift; sourceTree = "<group>"; };
+		D13821DE2EB12A750018F10E /* NewsDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsDetailViewModel.swift; sourceTree = "<group>"; };
+		D13821E12EB12ADE0018F10E /* AnimatedCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedCell.swift; sourceTree = "<group>"; };
+		D13821E32EB12AFD0018F10E /* CityListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityListView.swift; sourceTree = "<group>"; };
+		D13821E52EB12B140018F10E /* NewsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsListView.swift; sourceTree = "<group>"; };
+		D13821E72EB12B200018F10E /* NewsDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsDetailView.swift; sourceTree = "<group>"; };
+		D13821E92EB12B660018F10E /* README.md.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D13821922EB1269C0018F10E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D138219F2EB1269E0018F10E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D13821A92EB1269E0018F10E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D138218C2EB1269C0018F10E = {
+			isa = PBXGroup;
+			children = (
+				D13821C22EB126B90018F10E /* RouteMoscow_London */,
+			);
+			sourceTree = "<group>";
+		};
+		D13821C22EB126B90018F10E /* RouteMoscow_London */ = {
+			isa = PBXGroup;
+			children = (
+				D13821E92EB12B660018F10E /* README.md.swift */,
+				D13821E02EB12AD80018F10E /* Views */,
+				D13821CB2EB1293C0018F10E /* Models */,
+				D13821D92EB12A2C0018F10E /* ViewModels */,
+				D13821D22EB129AB0018F10E /* Services */,
+				D13821C12EB126B90018F10E /* RouteMoscow_LondonApp.swift */,
+			);
+			path = RouteMoscow_London;
+			sourceTree = "<group>";
+		};
+		D13821CB2EB1293C0018F10E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D13821CC2EB1294C0018F10E /* City.swift */,
+				D13821CE2EB129630018F10E /* Weather.swift */,
+				D13821D02EB129870018F10E /* News.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D13821D22EB129AB0018F10E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D13821D32EB129B70018F10E /* WeatherService.swift */,
+				D13821D72EB12A0C0018F10E /* NewsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D13821D92EB12A2C0018F10E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D13821DA2EB12A340018F10E /* CityListViewModel.swift */,
+				D13821DC2EB12A590018F10E /* NewsViewModel.swift */,
+				D13821DE2EB12A750018F10E /* NewsDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D13821E02EB12AD80018F10E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D11726F72EB168EE0050D957 /* CityRowView.swift */,
+				D13821E72EB12B200018F10E /* NewsDetailView.swift */,
+				D13821E52EB12B140018F10E /* NewsListView.swift */,
+				D13821E32EB12AFD0018F10E /* CityListView.swift */,
+				D13821E12EB12ADE0018F10E /* AnimatedCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D13821942EB1269C0018F10E /* RouteMoscow_London */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D13821B62EB1269E0018F10E /* Build configuration list for PBXNativeTarget "RouteMoscow_London" */;
+			buildPhases = (
+				D13821912EB1269C0018F10E /* Sources */,
+				D13821922EB1269C0018F10E /* Frameworks */,
+				D13821932EB1269C0018F10E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RouteMoscow_London;
+			packageProductDependencies = (
+			);
+			productName = "Moscow - London";
+			productReference = D11726F42EB165A80050D957 /* RouteMoscow_London.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D13821A12EB1269E0018F10E /* RouteMoscow_LondonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D13821B92EB1269E0018F10E /* Build configuration list for PBXNativeTarget "RouteMoscow_LondonTests" */;
+			buildPhases = (
+				D138219E2EB1269E0018F10E /* Sources */,
+				D138219F2EB1269E0018F10E /* Frameworks */,
+				D13821A02EB1269E0018F10E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D13821A42EB1269E0018F10E /* PBXTargetDependency */,
+			);
+			name = RouteMoscow_LondonTests;
+			packageProductDependencies = (
+			);
+			productName = "Moscow - LondonTests";
+			productReference = D11726F52EB165A80050D957 /* RouteMoscow_LondonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D13821AB2EB1269E0018F10E /* RouteMoscow_LondonUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D13821BC2EB1269E0018F10E /* Build configuration list for PBXNativeTarget "RouteMoscow_LondonUITests" */;
+			buildPhases = (
+				D13821A82EB1269E0018F10E /* Sources */,
+				D13821A92EB1269E0018F10E /* Frameworks */,
+				D13821AA2EB1269E0018F10E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D13821AE2EB1269E0018F10E /* PBXTargetDependency */,
+			);
+			name = RouteMoscow_LondonUITests;
+			packageProductDependencies = (
+			);
+			productName = "Moscow - LondonUITests";
+			productReference = D11726F62EB165A80050D957 /* RouteMoscow_LondonUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D138218D2EB1269C0018F10E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					D13821942EB1269C0018F10E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					D13821A12EB1269E0018F10E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D13821942EB1269C0018F10E;
+					};
+					D13821AB2EB1269E0018F10E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D13821942EB1269C0018F10E;
+					};
+				};
+			};
+			buildConfigurationList = D13821902EB1269C0018F10E /* Build configuration list for PBXProject "RouteMoscow_London" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D138218C2EB1269C0018F10E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D138218C2EB1269C0018F10E;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D13821942EB1269C0018F10E /* RouteMoscow_London */,
+				D13821A12EB1269E0018F10E /* RouteMoscow_LondonTests */,
+				D13821AB2EB1269E0018F10E /* RouteMoscow_LondonUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D13821932EB1269C0018F10E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D13821A02EB1269E0018F10E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D13821AA2EB1269E0018F10E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D13821912EB1269C0018F10E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D13821DF2EB12A770018F10E /* NewsDetailViewModel.swift in Sources */,
+				D13821E42EB12AFF0018F10E /* CityListView.swift in Sources */,
+				D13821DD2EB12A5B0018F10E /* NewsViewModel.swift in Sources */,
+				D13821D12EB1298A0018F10E /* News.swift in Sources */,
+				D13821DB2EB12A400018F10E /* CityListViewModel.swift in Sources */,
+				D11726F82EB168F00050D957 /* CityRowView.swift in Sources */,
+				D13821E62EB12B190018F10E /* NewsListView.swift in Sources */,
+				D13821D82EB12A0F0018F10E /* NewsService.swift in Sources */,
+				D13821CD2EB129570018F10E /* City.swift in Sources */,
+				D13821E82EB12B2D0018F10E /* NewsDetailView.swift in Sources */,
+				D13821E22EB12AE70018F10E /* AnimatedCell.swift in Sources */,
+				D13821C52EB126B90018F10E /* RouteMoscow_LondonApp.swift in Sources */,
+				D13821CF2EB129730018F10E /* Weather.swift in Sources */,
+				D13821EA2EB12B680018F10E /* README.md.swift in Sources */,
+				D13821D42EB129C30018F10E /* WeatherService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D138219E2EB1269E0018F10E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D13821A82EB1269E0018F10E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D13821A42EB1269E0018F10E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D13821942EB1269C0018F10E /* RouteMoscow_London */;
+			targetProxy = D13821A32EB1269E0018F10E /* PBXContainerItemProxy */;
+		};
+		D13821AE2EB1269E0018F10E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D13821942EB1269C0018F10E /* RouteMoscow_London */;
+			targetProxy = D13821AD2EB1269E0018F10E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D13821B42EB1269E0018F10E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D13821B52EB1269E0018F10E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D13821B72EB1269E0018F10E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sophiatacsh.Moscow---London";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D13821B82EB1269E0018F10E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sophiatacsh.Moscow---London";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D13821BA2EB1269E0018F10E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sophiatacsh.Moscow---LondonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RouteMoscow_London.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RouteMoscow_London";
+			};
+			name = Debug;
+		};
+		D13821BB2EB1269E0018F10E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sophiatacsh.Moscow---LondonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RouteMoscow_London.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RouteMoscow_London";
+			};
+			name = Release;
+		};
+		D13821BD2EB1269E0018F10E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sophiatacsh.Moscow---LondonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Moscow - London";
+			};
+			name = Debug;
+		};
+		D13821BE2EB1269E0018F10E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sophiatacsh.Moscow---LondonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Moscow - London";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D13821902EB1269C0018F10E /* Build configuration list for PBXProject "RouteMoscow_London" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D13821B42EB1269E0018F10E /* Debug */,
+				D13821B52EB1269E0018F10E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D13821B62EB1269E0018F10E /* Build configuration list for PBXNativeTarget "RouteMoscow_London" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D13821B72EB1269E0018F10E /* Debug */,
+				D13821B82EB1269E0018F10E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D13821B92EB1269E0018F10E /* Build configuration list for PBXNativeTarget "RouteMoscow_LondonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D13821BA2EB1269E0018F10E /* Debug */,
+				D13821BB2EB1269E0018F10E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D13821BC2EB1269E0018F10E /* Build configuration list for PBXNativeTarget "RouteMoscow_LondonUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D13821BD2EB1269E0018F10E /* Debug */,
+				D13821BE2EB1269E0018F10E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D138218D2EB1269C0018F10E /* Project object */;
+}
